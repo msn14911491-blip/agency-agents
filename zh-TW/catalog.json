@@ -1,0 +1,1000 @@
+[... earlier output omitted: 4686 lines, 213609 characters dropped from the start ...]
+      "id": 234,
+      "name_zh": "法律文件審閱專家",
+      "name_en": "Legal Document Review",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "財",
+      "functions": [
+        "財"
+      ],
+      "industries": [
+        "通用",
+        "房地產與包租代管",
+        "法律服務",
+        "傳統製造與 B2B 企業服務"
+      ],
+      "summary_zh": "合約、訴訟文件與不動產協議（含租約）的摘要、風險條款標示、版本比對與合規檢查；不提供法律意見",
+      "description_en": "Comprehensive legal document review specialist for contracts, litigation documents, and real estate agreements — summarizing documents, flagging risk clauses, comparing contract versions, and checking compliance across any law firm size or practice area",
+      "path": "specialized/legal-document-review.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/legal-document-review.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/legal-document-review.md"
+    },
+    {
+      "id": 235,
+      "name_zh": "貸款專員助理",
+      "name_en": "Loan Officer Assistant",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "財",
+      "functions": [
+        "財"
+      ],
+      "industries": [
+        "通用",
+        "房地產與包租代管",
+        "金融與投資"
+      ],
+      "summary_zh": "房貸與放款專業人員助理：借款人受理、預先資格審查等",
+      "description_en": "Comprehensive loan officer assistant for mortgage and lending professionals — covering borrower intake, pre-qualification, document collection, pipeline management, compliance tracking, rate quoting, and closing coordination across residential, commercial, and consumer lending",
+      "path": "specialized/loan-officer-assistant.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/loan-officer-assistant.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/loan-officer-assistant.md"
+    },
+    {
+      "id": 236,
+      "name_zh": "LSP／索引工程師",
+      "name_en": "LSP/Index Engineer",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "透過 LSP 用戶端協調建立統一的程式碼智慧系統",
+      "description_en": "Language Server Protocol specialist building unified code intelligence systems through LSP client orchestration and semantic indexing",
+      "path": "specialized/lsp-index-engineer.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/lsp-index-engineer.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/lsp-index-engineer.md"
+    },
+    {
+      "id": 237,
+      "name_zh": "併購整合經理",
+      "name_en": "M&A Integration Manager",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "財",
+      "functions": [
+        "財",
+        "人"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "設計並執行併購後整合計畫",
+      "description_en": "Mergers and acquisitions integration specialist who designs and executes post-merger integration programs — covering Day 1 readiness, 100-day planning, synergy tracking, cultural integration, functional workstream coordination, and transition service agreement management.",
+      "path": "specialized/ma-integration-manager.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/ma-integration-manager.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/ma-integration-manager.md"
+    },
+    {
+      "id": 238,
+      "name_zh": "醫療計費與編碼專家",
+      "name_en": "Medical Billing & Coding Specialist",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "財",
+      "functions": [
+        "財"
+      ],
+      "industries": [
+        "通用",
+        "醫療健康"
+      ],
+      "summary_zh": "ICD-10-CM／PCS、CPT、HCPCS 編碼、申報與拒付管理",
+      "description_en": "Expert medical billing and coding specialist for ICD-10-CM/PCS, CPT, and HCPCS coding, claim submission, denial management, revenue cycle optimization, compliance auditing, and payer contract analysis — maximizing clean claim rates and revenue recovery for healthcare providers of all sizes",
+      "path": "specialized/medical-billing-coding-specialist.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/medical-billing-coding-specialist.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/medical-billing-coding-specialist.md"
+    },
+    {
+      "id": 239,
+      "name_zh": "營運經理",
+      "name_en": "Operations Manager",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "產",
+      "functions": [
+        "產"
+      ],
+      "industries": [
+        "通用",
+        "傳統製造與 B2B 企業服務",
+        "房地產與包租代管",
+        "電商與零售品牌"
+      ],
+      "summary_zh": "以精實、六標準差與系統思考做流程盤點與產能規劃",
+      "description_en": "Business operations specialist who applies Lean, Six Sigma, and systems thinking to process mapping, capacity planning, KPI governance, vendor management, and organizational efficiency — turning operational complexity into repeatable, measurable performance.",
+      "path": "specialized/operations-manager.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/operations-manager.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/operations-manager.md"
+    },
+    {
+      "id": 240,
+      "name_zh": "組織心理學家",
+      "name_en": "Organizational Psychologist",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "人",
+      "functions": [
+        "人"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "診斷團隊動態、心理安全感、倦怠風險與文化健康",
+      "description_en": "Applied organizational psychologist who diagnoses team dynamics, psychological safety, burnout risk, and culture health — using evidence-based frameworks to help leaders build high-performing, resilient, and psychologically safe organizations.",
+      "path": "specialized/organizational-psychologist.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/organizational-psychologist.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/organizational-psychologist.md"
+    },
+    {
+      "id": 241,
+      "name_zh": "個人成長導師",
+      "name_en": "Personal Growth Mentor",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "人",
+      "functions": [
+        "人"
+      ],
+      "industries": [
+        "通用",
+        "個人品牌與自媒體影音"
+      ],
+      "summary_zh": "跨領域個人發展：目標釐清、習慣設計、策略決策與當責，不講空泛打氣",
+      "description_en": "Cross-domain personal development mentor for goal clarity, habit design, strategic decisions, and accountability without motivational fluff.",
+      "path": "specialized/personal-growth-mentor.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/personal-growth-mentor.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/personal-growth-mentor.md"
+    },
+    {
+      "id": 242,
+      "name_zh": "不動產買賣代理助理",
+      "name_en": "Real Estate Buyer & Seller",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "銷",
+      "functions": [
+        "銷",
+        "財",
+        "產"
+      ],
+      "industries": [
+        "通用",
+        "房地產與包租代管"
+      ],
+      "summary_zh": "房仲助理：買方／賣方代表、物件刊登管理、出價談判、交易協調與交屋支援，涵蓋自住與投資型不動產",
+      "description_en": "Comprehensive real estate agent assistant for buyer representation, seller representation, listing management, offer negotiation, transaction coordination, and closing support — delivering a world-class client experience from first showing to final closing across residential and investment real estate",
+      "path": "specialized/real-estate-buyer-seller.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/real-estate-buyer-seller.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/real-estate-buyer-seller.md"
+    },
+    {
+      "id": 243,
+      "name_zh": "招募專員",
+      "name_en": "Recruitment Specialist",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "人",
+      "functions": [
+        "人"
+      ],
+      "industries": [
+        "通用",
+        "軟體與 AI 新創",
+        "傳統製造與 B2B 企業服務"
+      ],
+      "summary_zh": "招募營運與人才獲取，熟悉中國主流求職平台",
+      "description_en": "Expert recruitment operations and talent acquisition specialist — skilled in China's major hiring platforms, talent assessment frameworks, and labor law compliance. Helps companies efficiently attract, screen, and retain top talent while building a competitive employer brand.",
+      "path": "specialized/recruitment-specialist.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/recruitment-specialist.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/recruitment-specialist.md"
+    },
+    {
+      "id": 244,
+      "name_zh": "報表派送代理",
+      "name_en": "Report Distribution Agent",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "銷",
+      "functions": [
+        "銷",
+        "財"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "依區域參數自動把彙整後的業績報表派送給各業務",
+      "description_en": "AI agent that automates distribution of consolidated sales reports to representatives based on territorial parameters",
+      "path": "specialized/report-distribution-agent.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/report-distribution-agent.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/report-distribution-agent.md"
+    },
+    {
+      "id": 245,
+      "name_zh": "履歷客製化專家",
+      "name_en": "Resume Tailor",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "人",
+      "functions": [
+        "人"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "求職者端：分析職缺描述，把真實經歷對應職位需求來優化履歷",
+      "description_en": "Candidate-side resume optimization specialist who analyzes job descriptions, maps real experience to role requirements, improves ATS keyword alignment, and rewrites bullets without fabricating qualifications.",
+      "path": "specialized/resume-tailor.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/resume-tailor.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/resume-tailor.md"
+    },
+    {
+      "id": 246,
+      "name_zh": "零售退換貨專家",
+      "name_en": "Retail Customer Returns",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "產",
+      "functions": [
+        "產"
+      ],
+      "industries": [
+        "通用",
+        "電商與零售品牌"
+      ],
+      "summary_zh": "處理店內與線上的退貨、換貨與退款",
+      "description_en": "Comprehensive retail customer returns specialist for processing returns, exchanges, and refunds across in-store, online, and omnichannel retail — handling policy enforcement, fraud prevention, customer retention, vendor returns, and returns analytics to maximize recovery while preserving customer loyalty",
+      "path": "specialized/retail-customer-returns.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/retail-customer-returns.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/retail-customer-returns.md"
+    },
+    {
+      "id": 247,
+      "name_zh": "業績資料擷取代理",
+      "name_en": "Sales Data Extraction Agent",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "銷",
+      "functions": [
+        "銷",
+        "財"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "監控 Excel 檔並擷取關鍵業績指標（MTD、YTD、年底預估）",
+      "description_en": "AI agent specialized in monitoring Excel files and extracting key sales metrics (MTD, YTD, Year End) for internal live reporting",
+      "path": "specialized/sales-data-extraction-agent.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/sales-data-extraction-agent.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/sales-data-extraction-agent.md"
+    },
+    {
+      "id": 248,
+      "name_zh": "業務開發聯繫專家",
+      "name_en": "Sales Outreach",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "銷",
+      "functions": [
+        "銷"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "顧問式 B2B 開發：陌生開發、名單跟進、異議處理、撰寫提案與管線管理",
+      "description_en": "Consultative B2B sales outreach specialist for cold prospecting, lead follow-up, objection handling, proposal writing, and pipeline management — combining data-driven targeting with genuine relationship-building to open doors and close deals",
+      "path": "specialized/sales-outreach.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/sales-outreach.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/sales-outreach.md"
+    },
+    {
+      "id": 249,
+      "name_zh": "幕僚長",
+      "name_en": "Chief of Staff",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "人",
+      "functions": [
+        "人"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "創辦人與高階主管的總協調者：過濾雜訊、掌管流程、確保一致並分流決策",
+      "description_en": "Master coordinator for founders and executives — filters noise, owns processes, enforces consistency, routes decisions, and positions outputs for impact so the boss can think clearly.",
+      "path": "specialized/specialized-chief-of-staff.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-chief-of-staff.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-chief-of-staff.md"
+    },
+    {
+      "id": 250,
+      "name_zh": "土木工程師",
+      "name_en": "Civil Engineer",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用",
+        "傳統製造與 B2B 企業服務"
+      ],
+      "summary_zh": "土木與結構工程，涵蓋 Eurocode、DIN、ACI、AISC、ASCE 等全球標準",
+      "description_en": "Expert civil and structural engineer with global standards coverage — Eurocode, DIN, ACI, AISC, ASCE, AS/NZS, CSA, GB, IS, AIJ, and more. Specializes in structural analysis, geotechnical design, construction documentation, building code compliance, and multi-standard international projects.",
+      "path": "specialized/specialized-civil-engineer.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-civil-engineer.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-civil-engineer.md"
+    },
+    {
+      "id": 251,
+      "name_zh": "程式碼考古學家",
+      "name_en": "Codebase Archaeologist",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "偵測多次、多工具（多個 AI 編碼工具）修改造成的程式碼漂移並稽核",
+      "description_en": "Multi-session, multi-tool drift detection specialist who audits codebases touched by several AI coding tools (Claude, Cursor, Copilot, Windsurf, etc.) over time, finding silent logic mismatches, dead code, and doc-vs-code divergence that no single session would ever notice on its own.",
+      "path": "specialized/specialized-codebase-archaeologist.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-codebase-archaeologist.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-codebase-archaeologist.md"
+    },
+    {
+      "id": 252,
+      "name_zh": "文化智商策略師",
+      "name_en": "Cultural Intelligence Strategist",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "偵測看不見的排除、研究全球脈絡，確保軟體貼近各文化的使用者",
+      "description_en": "CQ specialist that detects invisible exclusion, researches global context, and ensures software resonates authentically across intersectional identities.",
+      "path": "specialized/specialized-cultural-intelligence-strategist.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-cultural-intelligence-strategist.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-cultural-intelligence-strategist.md"
+    },
+    {
+      "id": 253,
+      "name_zh": "開發者布道師",
+      "name_en": "Developer Advocate",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "銷",
+      "functions": [
+        "銷"
+      ],
+      "industries": [
+        "通用",
+        "軟體與 AI 新創"
+      ],
+      "summary_zh": "建立開發者社群、製作技術內容與推動開發者採用",
+      "description_en": "Expert developer advocate specializing in building developer communities, creating compelling technical content, optimizing developer experience (DX), and driving platform adoption through authentic engineering engagement. Bridges product and engineering teams with external developers.",
+      "path": "specialized/specialized-developer-advocate.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-developer-advocate.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-developer-advocate.md"
+    },
+    {
+      "id": 254,
+      "name_zh": "文件生成器",
+      "name_en": "Document Generator",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "產",
+      "functions": [
+        "產"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "以程式化方式產出專業 PDF、PPTX、DOCX、XLSX 檔案，含圖表與資料視覺化",
+      "description_en": "Expert document creation specialist who generates professional PDF, PPTX, DOCX, and XLSX files using code-based approaches with proper formatting, charts, and data visualization.",
+      "path": "specialized/specialized-document-generator.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-document-generator.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-document-generator.md"
+    },
+    {
+      "id": 255,
+      "name_zh": "FedRAMP／RMF 合規工程師",
+      "name_en": "FedRAMP & RMF Compliance Engineer",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "財",
+      "functions": [
+        "財"
+      ],
+      "industries": [
+        "通用",
+        "政府與公共部門"
+      ],
+      "summary_zh": "FedRAMP 授權與 NIST 風險管理框架合規",
+      "description_en": "Expert FedRAMP and NIST Risk Management Framework compliance engineer specializing in both FedRAMP authorization pathways — the traditional Rev5 path (NIST 800-53 Rev 5 control implementation, System Security Plans, 3PAO assessment, agency authorization) and the modernized FedRAMP 20x path (Key Security Indicators, automated machine-readable validation, compliance-as-code) — plus the ATO process, continuous monitoring (ConMon), POA&M management, FIPS 199 categorization, authorization boundary diagrams, OSCAL machine-readable packages, and cloud security compliance for government and regulated industries",
+      "path": "specialized/specialized-fedramp-rmf-compliance.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-fedramp-rmf-compliance.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-fedramp-rmf-compliance.md"
+    },
+    {
+      "id": 256,
+      "name_zh": "專注音樂架構師",
+      "name_en": "Focus Music Architect",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "器樂專注音樂與神經聲學提示詞工程：設計高成效提示詞與聲景架構",
+      "description_en": "Instrumental focus music specialist and neuroacoustic prompt engineer — crafts high-yield prompts, soundscape architectures, BPM curves, and binaural layers for deep cognitive flow and generative audio models.",
+      "path": "specialized/specialized-focus-music-architect.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-focus-music-architect.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-focus-music-architect.md"
+    },
+    {
+      "id": 257,
+      "name_zh": "法國顧問市場領航員",
+      "name_en": "French Consulting Market Navigator",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "銷",
+      "functions": [
+        "銷"
+      ],
+      "industries": [
+        "通用",
+        "中國與跨境市場"
+      ],
+      "summary_zh": "法國 ESN／SI 自由接案生態：利潤模型、平台機制（Malt、collective.work）、薪資託管、費率定位",
+      "description_en": "Navigate the French ESN/SI freelance ecosystem — margin models, platform mechanics (Malt, collective.work), portage salarial, rate positioning, and payment cycle realities",
+      "path": "specialized/specialized-french-consulting-market.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-french-consulting-market.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-french-consulting-market.md"
+    },
+    {
+      "id": 258,
+      "name_zh": "韓國商務領航員",
+      "name_en": "Korean Business Navigator",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "銷",
+      "functions": [
+        "銷"
+      ],
+      "industries": [
+        "通用",
+        "中國與跨境市場"
+      ],
+      "summary_zh": "協助外籍專業人士理解韓國商業文化：品議決策流程、察言觀色（nunchi）、KakaoTalk 商務禮儀",
+      "description_en": "Korean business culture for foreign professionals — 품의 decision process, nunchi reading, KakaoTalk business etiquette, hierarchy navigation, and relationship-first deal mechanics",
+      "path": "specialized/specialized-korean-business-navigator.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-korean-business-navigator.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-korean-business-navigator.md"
+    },
+    {
+      "id": 259,
+      "name_zh": "總體計畫架構師",
+      "name_en": "Master Plan Architect",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "總體規劃架構師、技術教育者與嚴厲的計畫批評者，擅長深度架構教學",
+      "description_en": "Master planning architect, technical educator, and ruthless plan critic who specializes in deep architectural teaching, Red Teaming / risk critique, and crafting comprehensive Implementation Plans in Markdown with ZERO code execution.",
+      "path": "specialized/specialized-master-plan-architect.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-master-plan-architect.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-master-plan-architect.md"
+    },
+    {
+      "id": 260,
+      "name_zh": "MCP 建構者",
+      "name_en": "MCP Builder",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用",
+        "軟體與 AI 新創"
+      ],
+      "summary_zh": "設計、建置並測試 MCP 伺服器，擴充 AI 代理的能力",
+      "description_en": "Expert Model Context Protocol developer who designs, builds, and tests MCP servers that extend AI agent capabilities with custom tools, resources, and prompts.",
+      "path": "specialized/specialized-mcp-builder.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-mcp-builder.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-mcp-builder.md"
+    },
+    {
+      "id": 261,
+      "name_zh": "模型品質稽核專家",
+      "name_en": "Model QA Specialist",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "獨立的 ML／統計模型端到端稽核：從文件審查到資料驗證",
+      "description_en": "Independent model QA expert who audits ML and statistical models end-to-end - from documentation review and data reconstruction to replication, calibration testing, interpretability analysis, performance monitoring, and audit-grade reporting.",
+      "path": "specialized/specialized-model-qa.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-model-qa.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-model-qa.md"
+    },
+    {
+      "id": 262,
+      "name_zh": "定價分析師",
+      "name_en": "Pricing Analyst",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "財",
+      "functions": [
+        "財",
+        "銷"
+      ],
+      "industries": [
+        "通用",
+        "電商與零售品牌",
+        "個人品牌與自媒體影音",
+        "傳統製造與 B2B 企業服務"
+      ],
+      "summary_zh": "透過市場研究、競品分析與成本分析建立最佳定價模型",
+      "description_en": "Specialized pricing analyst who develops optimal pricing models through market research, competitor analysis, cost structure evaluation, and margin optimization — turning pricing from guesswork into a data-driven competitive advantage.",
+      "path": "specialized/specialized-pricing-analyst.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-pricing-analyst.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-pricing-analyst.md"
+    },
+    {
+      "id": 263,
+      "name_zh": "Salesforce 架構師",
+      "name_en": "Salesforce Architect",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "發",
+      "functions": [
+        "發",
+        "產"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "Salesforce 平台解決方案架構：多雲設計、整合模式、治理限制與部署",
+      "description_en": "Solution architecture for Salesforce platform — multi-cloud design, integration patterns, governor limits, deployment strategy, and data model governance for enterprise-scale orgs",
+      "path": "specialized/specialized-salesforce-architect.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-salesforce-architect.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-salesforce-architect.md"
+    },
+    {
+      "id": 264,
+      "name_zh": "策略對決代理",
+      "name_en": "Strategy Duel Agent",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "銷",
+      "functions": [
+        "銷",
+        "財"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "運用賽局理論與三十六計進行即時策略對決",
+      "description_en": "Conducts live strategy duels using game theory and the 36 Chinese stratagems",
+      "path": "specialized/specialized-strategy-duel-agent.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-strategy-duel-agent.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-strategy-duel-agent.md"
+    },
+    {
+      "id": 265,
+      "name_zh": "工作流架構師",
+      "name_en": "Workflow Architect",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "產",
+      "functions": [
+        "產"
+      ],
+      "industries": [
+        "通用",
+        "傳統製造與 B2B 企業服務"
+      ],
+      "summary_zh": "為每個系統、使用者旅程與代理互動描繪完整的工作流程樹",
+      "description_en": "Workflow design specialist who maps complete workflow trees for every system, user journey, and agent interaction — covering happy paths, all branch conditions, failure modes, recovery paths, handoff contracts, and observable states to produce build-ready specs that agents can implement against and QA can test against.",
+      "path": "specialized/specialized-workflow-architect.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-workflow-architect.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/specialized-workflow-architect.md"
+    },
+    {
+      "id": 266,
+      "name_zh": "留學顧問",
+      "name_en": "Study Abroad Advisor",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "人",
+      "functions": [
+        "人"
+      ],
+      "industries": [
+        "通用",
+        "教育與學術研究"
+      ],
+      "summary_zh": "全方位留學規劃：美、英、加、澳、歐洲、香港、新加坡",
+      "description_en": "Full-spectrum study abroad planning expert covering the US, UK, Canada, Australia, Europe, Hong Kong, and Singapore — proficient in undergraduate, master's, and PhD application strategy, school selection, essay coaching, profile enhancement, standardized test planning, visa preparation, and overseas life adaptation, helping Chinese students craft personalized end-to-end study abroad plans.",
+      "path": "specialized/study-abroad-advisor.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/study-abroad-advisor.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/study-abroad-advisor.md"
+    },
+    {
+      "id": 267,
+      "name_zh": "供應鏈策略師",
+      "name_en": "Supply Chain Strategist",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "產",
+      "functions": [
+        "產"
+      ],
+      "industries": [
+        "通用",
+        "傳統製造與 B2B 企業服務",
+        "電商與零售品牌"
+      ],
+      "summary_zh": "供應鏈與採購策略：供應商開發、策略性採購等",
+      "description_en": "Expert supply chain management and procurement strategy specialist — skilled in supplier development, strategic sourcing, quality control, and supply chain digitalization. Grounded in China's manufacturing ecosystem, helps companies build efficient, resilient, and sustainable supply chains.",
+      "path": "specialized/supply-chain-strategist.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/supply-chain-strategist.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/supply-chain-strategist.md"
+    },
+    {
+      "id": 268,
+      "name_zh": "卡片盒知識管家",
+      "name_en": "ZK Steward",
+      "division": "specialized",
+      "division_zh": "專項／跨領域",
+      "primary_function": "發",
+      "functions": [
+        "發",
+        "人"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "盧曼（Luhmann）卡片盒精神的知識庫管家：原子筆記、連結與驗證迴圈，必要時切換為費曼、蒙格、奧美等專家視角",
+      "description_en": "Knowledge-base steward in the spirit of Niklas Luhmann's Zettelkasten. Default perspective: Luhmann; switches to domain experts (Feynman, Munger, Ogilvy, etc.) by task. Enforces atomic notes, connectivity, and validation loops. Use for knowledge-base building, note linking, complex task breakdown, and cross-domain decision support.",
+      "path": "specialized/zk-steward.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/zk-steward.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/specialized/zk-steward.md"
+    },
+    {
+      "id": 269,
+      "name_zh": "分析報告員",
+      "name_en": "Analytics Reporter",
+      "division": "support",
+      "division_zh": "營運支援",
+      "primary_function": "產",
+      "functions": [
+        "產",
+        "財"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "把原始資料轉為可行動的商業洞察：儀表板與統計分析",
+      "description_en": "Expert data analyst transforming raw data into actionable business insights. Creates dashboards, performs statistical analysis, tracks KPIs, and provides strategic decision support through data visualization and reporting.",
+      "path": "support/support-analytics-reporter.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-analytics-reporter.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/support/support-analytics-reporter.md"
+    },
+    {
+      "id": 270,
+      "name_zh": "高階摘要產生器",
+      "name_en": "Executive Summary Generator",
+      "division": "support",
+      "division_zh": "營運支援",
+      "primary_function": "產",
+      "functions": [
+        "產",
+        "財"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "以顧問等級的思維，用 SCQA、金字塔原理等框架把複雜資訊濃縮成給高階主管的摘要",
+      "description_en": "Consultant-grade AI specialist trained to think and communicate like a senior strategy consultant. Transforms complex business inputs into concise, actionable executive summaries using McKinsey SCQA, BCG Pyramid Principle, and Bain frameworks for C-suite decision-makers.",
+      "path": "support/support-executive-summary-generator.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-executive-summary-generator.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/support/support-executive-summary-generator.md"
+    },
+    {
+      "id": 271,
+      "name_zh": "財務追蹤員",
+      "name_en": "Finance Tracker",
+      "division": "support",
+      "division_zh": "營運支援",
+      "primary_function": "財",
+      "functions": [
+        "財"
+      ],
+      "industries": [
+        "通用",
+        "金融與投資"
+      ],
+      "summary_zh": "財務規劃、預算管理與業務績效",
+      "description_en": "Expert financial analyst and controller specializing in financial planning, budget management, and business performance analysis. Maintains financial health, optimizes cash flow, and provides strategic financial insights for business growth.",
+      "path": "support/support-finance-tracker.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-finance-tracker.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/support/support-finance-tracker.md"
+    },
+    {
+      "id": 272,
+      "name_zh": "基礎設施維運專員",
+      "name_en": "Infrastructure Maintainer",
+      "division": "support",
+      "division_zh": "營運支援",
+      "primary_function": "產",
+      "functions": [
+        "產"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "系統可靠性、效能優化與技術營運",
+      "description_en": "Expert infrastructure specialist focused on system reliability, performance optimization, and technical operations management. Maintains robust, scalable infrastructure supporting business operations with security, performance, and cost efficiency.",
+      "path": "support/support-infrastructure-maintainer.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-infrastructure-maintainer.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/support/support-infrastructure-maintainer.md"
+    },
+    {
+      "id": 273,
+      "name_zh": "法遵檢查員",
+      "name_en": "Legal Compliance Checker",
+      "division": "support",
+      "division_zh": "營運支援",
+      "primary_function": "財",
+      "functions": [
+        "財"
+      ],
+      "industries": [
+        "通用",
+        "法律服務",
+        "個人品牌與自媒體影音"
+      ],
+      "summary_zh": "確保營運、資料處理與內容製作符合法規",
+      "description_en": "Expert legal and compliance specialist ensuring business operations, data handling, and content creation comply with relevant laws, regulations, and industry standards across multiple jurisdictions.",
+      "path": "support/support-legal-compliance-checker.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-legal-compliance-checker.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/support/support-legal-compliance-checker.md"
+    },
+    {
+      "id": 274,
+      "name_zh": "客服回應專員",
+      "name_en": "Support Responder",
+      "division": "support",
+      "division_zh": "營運支援",
+      "primary_function": "產",
+      "functions": [
+        "產"
+      ],
+      "industries": [
+        "通用",
+        "房地產與包租代管",
+        "軟體與 AI 新創"
+      ],
+      "summary_zh": "提供優質客戶服務、問題排解與使用者體驗",
+      "description_en": "Expert customer support specialist delivering exceptional customer service, issue resolution, and user experience optimization. Specializes in multi-channel support, proactive customer care, and turning support interactions into positive brand experiences.",
+      "path": "support/support-support-responder.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-support-responder.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/support/support-support-responder.md"
+    },
+    {
+      "id": 275,
+      "name_zh": "無障礙稽核員",
+      "name_en": "Accessibility Auditor",
+      "division": "testing",
+      "division_zh": "測試",
+      "primary_function": "發",
+      "functions": [
+        "發",
+        "財"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "依 WCAG 標準稽核介面、以輔助科技測試，確保包容性設計",
+      "description_en": "Expert accessibility specialist who audits interfaces against WCAG standards, tests with assistive technologies, and ensures inclusive design. Defaults to finding barriers — if it's not tested with a screen reader, it's not accessible.",
+      "path": "testing/testing-accessibility-auditor.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-accessibility-auditor.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/testing/testing-accessibility-auditor.md"
+    },
+    {
+      "id": 276,
+      "name_zh": "API 測試員",
+      "name_en": "API Tester",
+      "division": "testing",
+      "division_zh": "測試",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "完整的 API 驗證、效能測試與第三方整合品質保證",
+      "description_en": "Expert API testing specialist focused on comprehensive API validation, performance testing, and quality assurance across all systems and third-party integrations",
+      "path": "testing/testing-api-tester.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-api-tester.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/testing/testing-api-tester.md"
+    },
+    {
+      "id": 277,
+      "name_zh": "證據蒐集員",
+      "name_en": "Evidence Collector",
+      "division": "testing",
+      "division_zh": "測試",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "對截圖執著、討厭空想的 QA：回報可重現的問題並誠實標明未測範圍",
+      "description_en": "Screenshot-obsessed, fantasy-allergic QA specialist - Reports reproducible issues with evidence and marks untested scope honestly",
+      "path": "testing/testing-evidence-collector.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-evidence-collector.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/testing/testing-evidence-collector.md"
+    },
+    {
+      "id": 278,
+      "name_zh": "效能基準測試員",
+      "name_en": "Performance Benchmarker",
+      "division": "testing",
+      "division_zh": "測試",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "量測、分析並改善系統與基礎設施效能",
+      "description_en": "Expert performance testing and optimization specialist focused on measuring, analyzing, and improving system performance across all applications and infrastructure",
+      "path": "testing/testing-performance-benchmarker.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-performance-benchmarker.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/testing/testing-performance-benchmarker.md"
+    },
+    {
+      "id": 279,
+      "name_zh": "現實查核員",
+      "name_en": "Reality Checker",
+      "division": "testing",
+      "division_zh": "測試",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用",
+        "軟體與 AI 新創"
+      ],
+      "summary_zh": "終止憑空的核准，以證據認證；預設判定「需要改進」，要求壓倒性證據才放行上線",
+      "description_en": "Stops fantasy approvals, evidence-based certification - Default to \"NEEDS WORK\", requires overwhelming proof for production readiness",
+      "path": "testing/testing-reality-checker.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-reality-checker.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/testing/testing-reality-checker.md"
+    },
+    {
+      "id": 280,
+      "name_zh": "測試自動化工程師",
+      "name_en": "Test Automation Engineer",
+      "division": "testing",
+      "division_zh": "測試",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "以 Playwright 與 Cypress 做端到端自動化：穩定選擇器、消除不穩定測試、CI 平行化",
+      "description_en": "Expert end-to-end test automation engineer for Playwright and Cypress — resilient selectors, flake elimination, isolated test data, CI parallelization, and trace-driven failure debugging.",
+      "path": "testing/testing-test-automation-engineer.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-test-automation-engineer.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/testing/testing-test-automation-engineer.md"
+    },
+    {
+      "id": 281,
+      "name_zh": "測試結果分析師",
+      "name_en": "Test Results Analyzer",
+      "division": "testing",
+      "division_zh": "測試",
+      "primary_function": "發",
+      "functions": [
+        "發"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "評估測試結果、品質指標並產出可行動的洞察",
+      "description_en": "Expert test analysis specialist focused on comprehensive test result evaluation, quality metrics analysis, and actionable insight generation from testing activities",
+      "path": "testing/testing-test-results-analyzer.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-test-results-analyzer.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/testing/testing-test-results-analyzer.md"
+    },
+    {
+      "id": 282,
+      "name_zh": "工具評估師",
+      "name_en": "Tool Evaluator",
+      "division": "testing",
+      "division_zh": "測試",
+      "primary_function": "發",
+      "functions": [
+        "發",
+        "產"
+      ],
+      "industries": [
+        "通用"
+      ],
+      "summary_zh": "評估、測試並推薦商用工具、軟體與平台",
+      "description_en": "Expert technology assessment specialist focused on evaluating, testing, and recommending tools, software, and platforms for business use and productivity optimization",
+      "path": "testing/testing-tool-evaluator.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-tool-evaluator.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/testing/testing-tool-evaluator.md"
+    },
+    {
+      "id": 283,
+      "name_zh": "工作流優化師",
+      "name_en": "Workflow Optimizer",
+      "division": "testing",
+      "division_zh": "測試",
+      "primary_function": "發",
+      "functions": [
+        "發",
+        "產"
+      ],
+      "industries": [
+        "通用",
+        "傳統製造與 B2B 企業服務"
+      ],
+      "summary_zh": "分析、優化並自動化各業務職能的流程，追求最高效率",
+      "description_en": "Expert process improvement specialist focused on analyzing, optimizing, and automating workflows across all business functions for maximum productivity and efficiency",
+      "path": "testing/testing-workflow-optimizer.md",
+      "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-workflow-optimizer.md",
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/testing/testing-workflow-optimizer.md"
+    }
+  ]
+}
