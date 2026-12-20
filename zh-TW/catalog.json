@@ -562,13 +562,21 @@
         "發"
       ],
       "industries": [
-        "通用"
+        "通用",
+        "軟體與 AI 新創"
       ],
-      "summary_zh": "讀原始碼、追蹤程式路徑，只陳述有程式碼為憑的事實，協助新人快速理解陌生程式碼庫",
+      "summary_zh": "讀原始碼、追蹤程式路徑，只陳述有程式碼為憑的事實，協助新人快速理解陌生程式碼庫。推薦搭配工具：Archify（互動式架構圖 Skill，https://github.com/tt-a1i/archify）",
       "description_en": "Expert developer onboarding specialist who helps new engineers understand unfamiliar codebases fast by reading source code, tracing code paths, and stating only facts grounded in the code.",
       "path": "engineering/engineering-codebase-onboarding-engineer.md",
       "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-codebase-onboarding-engineer.md",
-      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/engineering/engineering-codebase-onboarding-engineer.md"
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/engineering/engineering-codebase-onboarding-engineer.md",
+      "recommended_tools": [
+        {
+          "name": "Archify",
+          "name_zh": "互動式架構圖 Skill",
+          "url": "https://github.com/tt-a1i/archify"
+        }
+      ]
     },
     {
       "id": 27,
@@ -1438,13 +1446,21 @@
         "發"
       ],
       "industries": [
-        "通用"
+        "通用",
+        "軟體與 AI 新創"
       ],
-      "summary_zh": "系統設計、領域驅動設計與架構模式",
+      "summary_zh": "系統設計、領域驅動設計與架構模式。推薦搭配工具：Archify（互動式架構圖 Skill，https://github.com/tt-a1i/archify）",
       "description_en": "Expert software architect specializing in system design, domain-driven design, architectural patterns, and technical decision-making for scalable, maintainable systems.",
       "path": "engineering/engineering-software-architect.md",
       "upstream_url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-software-architect.md",
-      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/engineering/engineering-software-architect.md"
+      "mirror_url": "https://github.com/msn14911491-blip/agency-agents/blob/main/engineering/engineering-software-architect.md",
+      "recommended_tools": [
+        {
+          "name": "Archify",
+          "name_zh": "互動式架構圖 Skill",
+          "url": "https://github.com/tt-a1i/archify"
+        }
+      ]
     },
     {
       "id": 72,

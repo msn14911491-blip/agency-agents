@@ -44,6 +44,8 @@
 | AI 工程師 | AI Engineer | 發 | 機器學習模型開發、部署並整合進正式產品 | [`engineering/engineering-ai-engineer.md`](../../engineering/engineering-ai-engineer.md) |
 | 快速原型開發者 | Rapid Prototyper | 發 | 超快速的概念驗證與 MVP 製作 | [`engineering/engineering-rapid-prototyper.md`](../../engineering/engineering-rapid-prototyper.md) |
 | DevOps 自動化工程師 | DevOps Automator | 發 | 基礎設施自動化、CI/CD 管線開發與雲端營運 | [`engineering/engineering-devops-automator.md`](../../engineering/engineering-devops-automator.md) |
+| 程式碼庫上手工程師 | Codebase Onboarding Engineer | 發 | 讀原始碼、追蹤程式路徑，只陳述有程式碼為憑的事實，協助新人快速理解陌生程式碼庫。推薦搭配工具：Archify（互動式架構圖 Skill，https://github.com/tt-a1i/archify） | [`engineering/engineering-codebase-onboarding-engineer.md`](../../engineering/engineering-codebase-onboarding-engineer.md) |
+| 軟體架構師 | Software Architect | 發 | 系統設計、領域驅動設計與架構模式。推薦搭配工具：Archify（互動式架構圖 Skill，https://github.com/tt-a1i/archify） | [`engineering/engineering-software-architect.md`](../../engineering/engineering-software-architect.md) |
 | 現實查核員 | Reality Checker | 發 | 終止憑空的核准，以證據認證；預設判定「需要改進」，要求壓倒性證據才放行上線 | [`testing/testing-reality-checker.md`](../../testing/testing-reality-checker.md) |
 
 ### 財｜財務法務與管理
@@ -66,3 +68,4 @@
 | 日期 | 更新內容 |
 |---|---|
 | 2026-12-19 | 建立起手式範例 |
+| 2026-12-20 | 「發」區塊補上程式碼庫上手工程師、軟體架構師，並註記可搭配 Archify 工具 |

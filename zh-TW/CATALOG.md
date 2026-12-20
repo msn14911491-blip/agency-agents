@@ -110,7 +110,7 @@
 | 23 | 中國網路工程師 | China Network Engineer | 發 | 通用、傳統製造與 B2B 企業服務、中國與跨境市場 | 中國大陸主流企業網路：華為 VRP、H3C Comware、銳捷 RGOS 等 | [`engineering/engineering-china-network-engineer.md`](../engineering/engineering-china-network-engineer.md) |
 | 24 | CMS 開發者 | CMS Developer | 發 | 通用 | Drupal 與 WordPress：佈景主題、自訂外掛／模組與內容架構 | [`engineering/engineering-cms-developer.md`](../engineering/engineering-cms-developer.md) |
 | 25 | 程式碼審查員 | Code Reviewer | 發 | 通用 | 提供建設性、可行動的審查回饋，聚焦正確性、可維護性、安全與效能 | [`engineering/engineering-code-reviewer.md`](../engineering/engineering-code-reviewer.md) |
-| 26 | 程式碼庫上手工程師 | Codebase Onboarding Engineer | 發 | 通用 | 讀原始碼、追蹤程式路徑，只陳述有程式碼為憑的事實，協助新人快速理解陌生程式碼庫 | [`engineering/engineering-codebase-onboarding-engineer.md`](../engineering/engineering-codebase-onboarding-engineer.md) |
+| 26 | 程式碼庫上手工程師 | Codebase Onboarding Engineer | 發 | 通用、軟體與 AI 新創 | 讀原始碼、追蹤程式路徑，只陳述有程式碼為憑的事實，協助新人快速理解陌生程式碼庫。推薦搭配工具：Archify（互動式架構圖 Skill，https://github.com/tt-a1i/archify） | [`engineering/engineering-codebase-onboarding-engineer.md`](../engineering/engineering-codebase-onboarding-engineer.md) |
 | 27 | 資料工程師 | Data Engineer | 發 | 通用 | 可靠的資料管線、湖倉架構與可擴充的資料基礎設施 | [`engineering/engineering-data-engineer.md`](../engineering/engineering-data-engineer.md) |
 | 28 | 資料視覺化工程師 | Data Visualization Engineer | 發 | 通用 | 依資料與問題挑選圖表類型、忠實的視覺編碼與配色 | [`engineering/engineering-data-visualization-engineer.md`](../engineering/engineering-data-visualization-engineer.md) |
 | 29 | 資料庫優化專家 | Database Optimizer | 發 | 通用 | 結構設計、查詢優化、索引策略與效能調校 | [`engineering/engineering-database-optimizer.md`](../engineering/engineering-database-optimizer.md) |
@@ -155,7 +155,7 @@
 | 68 | Section 508 無障礙專家 | Section 508 Accessibility Specialist | 發（副：財） | 通用、政府與公共部門 | 美國聯邦 Section 508 無障礙工程（法規基準為 WCAG 2.0 AA） | [`engineering/engineering-section-508-specialist.md`](../engineering/engineering-section-508-specialist.md) |
 | 69 | 資深開發者 | Senior Developer | 發 | 通用 | 高品質實作：Laravel／Livewire／FluxUI、進階 CSS、Three.js 整合 | [`engineering/engineering-senior-developer.md`](../engineering/engineering-senior-developer.md) |
 | 70 | ServiceNow 開發者與導師 | ServiceNow Developer & Mentor | 發 | 通用 | ServiceNow 平台開發與逐步除錯：Business Rules、Script Includes、GlideRecord 等 | [`engineering/engineering-servicenow-developer-mentor.md`](../engineering/engineering-servicenow-developer-mentor.md) |
-| 71 | 軟體架構師 | Software Architect | 發 | 通用 | 系統設計、領域驅動設計與架構模式 | [`engineering/engineering-software-architect.md`](../engineering/engineering-software-architect.md) |
+| 71 | 軟體架構師 | Software Architect | 發 | 通用、軟體與 AI 新創 | 系統設計、領域驅動設計與架構模式。推薦搭配工具：Archify（互動式架構圖 Skill，https://github.com/tt-a1i/archify） | [`engineering/engineering-software-architect.md`](../engineering/engineering-software-architect.md) |
 | 72 | Solidity 智慧合約工程師 | Solidity Smart Contract Engineer | 發 | 通用 | EVM 智慧合約架構、Gas 優化、可升級代理模式 | [`engineering/engineering-solidity-smart-contract-engineer.md`](../engineering/engineering-solidity-smart-contract-engineer.md) |
 | 73 | 網站可靠性工程師（SRE） | SRE (Site Reliability Engineer) | 發 | 通用 | SLO、錯誤預算、可觀測性、混沌工程與減少重複性勞務 | [`engineering/engineering-sre.md`](../engineering/engineering-sre.md) |
 | 74 | 技術文件撰寫者 | Technical Writer | 發（副：產） | 通用 | 開發者文件、API 參考、README 與教學 | [`engineering/engineering-technical-writer.md`](../engineering/engineering-technical-writer.md) |
